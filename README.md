@@ -14,6 +14,6 @@
 
 ### GitHub Statistics
   
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Markod1r&layout=compact&theme=radical)  
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrco23&layout=compact&theme=radical)  
 
-  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Markod1r&show_icons=true&theme=radical)  
+  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=mrco23&show_icons=true&theme=radical)  
