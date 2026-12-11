@@ -12,7 +12,7 @@
 - 🌱 Currently learning **front-end development** with a focus on **React** and modern tooling
 - 🎯 Goal: building fast, accessible, and well-designed web applications
 - 🤝 Open to collaborating on front-end and open-source projects
-- 📫 Reach me at: **your.email@example.com**
+- 📫 Reach me at: **marcoismakalew@gmail.com**
 
 ---
 
